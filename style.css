@@ -1,0 +1,87 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+    background-color: rgb(142, 0, 0);
+}
+.section{
+    width: 700px;
+    margin: auto;
+    background-color: white;
+    border-radius: 20px;
+}
+.section>img{
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+h1{
+    text-align: center;
+    padding-top: 20px;
+}
+hr{
+    /* color: rgb(142, 0, 0); */
+    border-style: dotted;
+    border-width: 1px;
+    border-color: rgb(142, 0, 0);
+}
+.section>form{
+    padding: 20px;
+}
+.section>form>fieldset{
+    border: none;
+    padding: 10px 0;
+    margin: 0;
+}
+.section>form>fieldset>legend{
+    font-weight: 600;
+}
+.team-name{
+    width: 100%;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
+.flex>*{
+    width: 49%;
+}
+.flex>div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.logo>input{
+    display: none;
+}
+.logo{
+    display: flex;
+    flex-direction: column;
+    background-color: lightgray;
+    border: dashed 1px grey;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+}
+.save, .register{
+    
+    color:white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 10px;
+}
+input{
+    padding: 7px;
+}
+.save{
+    background-color: rgb(142, 0, 0);
+}
+.register{
+    background-color: rgb(1, 1, 91);
+    width: 100%;
+    margin-top: 10px;
+}
+.grey{
+    color: grey;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <section class="section">
+      <img  src="./game.png" alt="Game" />
+      <h1>Gaming Tournament Registration Form</h1>
+      <form action="">
+        <fieldset>
+          <legend>Application Type</legend>
+          <label><input name="app" type="radio" />Individual Application</label>
+          <label><input name="app" type="radio" />Team Application </label>
+        </fieldset>
+        <hr />
+        <fieldset>
+          <legend>Team Name</legend>
+          <input class="team-name" name="teamName" type="text" />
+        </fieldset>
+        <fieldset class="flex">
+          <legend>Team Coach</legend>
+          <input name="firstName" type="text" placeholder="First Name" />
+          <input name="lastName" type="text" placeholder="Last Name" />
+        </fieldset>
+        <fieldset>
+          <legend>Team Logo</legend>
+          <label class="logo"
+            ><input name="logo" type="file" /> <span>&#11014;</span
+            ><span>Browse Files </span
+            ><span class="grey">Drag and drop files here </span></label
+          >
+        </fieldset>
+        <fieldset class="flex">
+          <legend>Players</legend>
+          <input name="playerName" type="text" placeholder="Name" />
+          <input name="email" placeholder="Email" type="email" />
+        </fieldset>
+        <button class="save" type="button">SAVE</button>
+        <fieldset class="flex">
+          <div>
+            <label><input type="checkbox" />League of Legends </label
+            ><label><input type="checkbox" />Overwatch</label
+            ><label><input type="checkbox" />World of Warcraft </label>
+          </div>
+          <div>
+            <label><input type="checkbox" />Warhammer</label
+            ><label><input type="checkbox" />Fifa 21 </label
+            ><label><input type="checkbox" />Destiny 2 Competitive </label>
+          </div>
+        </fieldset>
+        <button class="register" type="submit">Register</button>
+      </form>
+    </section>
+  </body>
+</html>

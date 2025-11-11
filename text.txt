@@ -1,0 +1,22 @@
+Gaming Tournament Registration Form
+Application Type
+Individual Application
+Team Application
+Team Name
+Team Coach
+First Name
+Last Name
+Team Logo
+Browse Files
+Drag and drop files here
+Players
+Name
+Email
+SAVE
+League of Legends
+Overwatch
+World of Warcraft
+Warhammer
+Fifa 21
+Destiny 2 Competitive
+Register
